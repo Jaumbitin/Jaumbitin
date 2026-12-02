@@ -32,10 +32,3 @@
 | [DetectorDeFraudeBancaria](https://github.com/Jaumbitin/DetectorDeFraudeBancaria) | Detecção de transações suspeitas | Java |
 | [sistema-agendamento-api](https://github.com/Jaumbitin/sistema-agendamento-api) | API de agendamentos | Python |
 | [beecrowd-java](https://github.com/Jaumbitin/beecrowd-java) | Soluções de exercícios de algoritmos | Java |
-
-### 📊 Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaumbitin&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaumbitin&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens">
-</p>
