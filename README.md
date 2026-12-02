@@ -28,7 +28,9 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [task-manager-api](https://github.com/Jaumbitin/task-manager-api) | API de gestão de tarefas | Java |
-| [DetectorDeFraudeBancaria](https://github.com/Jaumbitin/DetectorDeFraudeBancaria) | Detecção de transações suspeitas | Java |
-| [sistema-agendamento-api](https://github.com/Jaumbitin/sistema-agendamento-api) | API de agendamentos | Python |
+| [task-manager-api](https://github.com/Jaumbitin/task-manager-api) | API REST de tarefas com autenticação JWT | Java · Spring Boot · PostgreSQL |
+| [task-manager-desktop](https://github.com/Jaumbitin/task-manager-desktop) | Cliente desktop da task-manager-api | Java · JavaFX |
+| [conecta](https://github.com/Jaumbitin/conecta) | Chat desktop com salas e envio de arquivos por TCP | Java · JavaFX |
+| [DetectorDeFraudeBancaria](https://github.com/Jaumbitin/DetectorDeFraudeBancaria) | Classificação de transações suspeitas com árvore de decisão | Java · Weka |
+| [sistema-agendamento-api](https://github.com/Jaumbitin/sistema-agendamento-api) | API de agendamento de aulas e matrículas | Python · FastAPI |
 | [beecrowd-java](https://github.com/Jaumbitin/beecrowd-java) | Soluções de exercícios de algoritmos | Java |
