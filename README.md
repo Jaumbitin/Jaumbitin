@@ -24,6 +24,15 @@
   <img src="https://skillicons.dev/icons?i=java,python,ts,js,react,nodejs,git,github,idea,vscode&theme=dark" alt="Tecnologias">
 </p>
 
+### 💼 Sistemas para clientes
+
+Sistemas de PDV que desenvolvi para lojas e que estão em uso. O código é privado para proteger os dados dos clientes, e os repositórios abaixo descrevem cada projeto.
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [pdv-assistencia-tecnica](https://github.com/Jaumbitin/pdv-assistencia-tecnica) | Ordens de serviço, frente de caixa e fotos dos aparelhos para assistência técnica de celulares | JavaScript · Cloudflare Workers · D1 · R2 |
+| [pdv-gestao-varejo](https://github.com/Jaumbitin/pdv-gestao-varejo) | Frente de caixa, estoque, finanças e backup para loja de varejo | React · TypeScript · Node.js · Express |
+
 ### 🚀 Projetos em destaque
 
 | Projeto | Descrição | Stack |
