@@ -15,7 +15,7 @@
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas (conclusão prevista: dez/2027)
 - 🔧 Construo APIs, sistemas de gestão e aplicações desktop e web
 - 🧠 Pratico lógica e algoritmos resolvendo exercícios no beecrowd
-- 🌎 Inglês fluente e espanhol profissional
+- 🌎 Inglês fluente e espanhol intermediário 
 - 🎯 Objetivo: primeira vaga como desenvolvedor back-end / full stack
 
 ### 🛠️ Tecnologias
