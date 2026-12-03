@@ -4,7 +4,7 @@ Estudo Análise e Desenvolvimento de Sistemas na Estácio, com conclusão previs
 
 Já fiz APIs, sistemas de gestão e aplicações desktop e web. Dois desses sistemas são PDVs que lojas usam no dia a dia. Para treinar lógica, resolvo exercícios no beecrowd.
 
-Falo inglês fluente e espanhol intermediário.
+Falo inglês avançado e espanhol intermediário.
 
 Contato: [jvreisb@outlook.com](mailto:jvreisb@outlook.com)
 
