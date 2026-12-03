@@ -1,39 +1,27 @@
-<h1 align="center">Olá, eu sou o João Victor 👋</h1>
-<p align="center">
-  Estudante de <b>Análise e Desenvolvimento de Sistemas</b> na Estácio · Rio de Janeiro, RJ<br>
-  Desenvolvendo com <b>Java</b>, <b>Python</b> e <b>TypeScript</b> · Em busca da primeira oportunidade em TI
-</p>
+# João Victor
 
-<p align="center">
-  <a href="mailto:jvreisb@outlook.com"><img src="https://img.shields.io/badge/jvreisb@outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"></a>
-</p>
+Estudo Análise e Desenvolvimento de Sistemas na Estácio, com conclusão prevista para dezembro de 2027, e moro no Rio de Janeiro. Programo principalmente em Java, Python e TypeScript e estou procurando minha primeira vaga como desenvolvedor back-end ou full stack.
 
----
+Já fiz APIs, sistemas de gestão e aplicações desktop e web. Dois desses sistemas são PDVs que lojas usam no dia a dia. Para treinar lógica, resolvo exercícios no beecrowd.
 
-### 🧑‍💻 Sobre mim
+Falo inglês fluente e espanhol intermediário.
 
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas (conclusão prevista: dez/2027)
-- 🔧 Construo APIs, sistemas de gestão e aplicações desktop e web
-- 🧠 Pratico lógica e algoritmos resolvendo exercícios no beecrowd
-- 🌎 Inglês fluente e espanhol intermediário 
-- 🎯 Objetivo: primeira vaga como desenvolvedor back-end / full stack
+Contato: [jvreisb@outlook.com](mailto:jvreisb@outlook.com)
 
-### 🛠️ Tecnologias
+## Tecnologias
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,ts,js,react,nodejs,git,github,idea,vscode&theme=dark" alt="Tecnologias">
-</p>
+<img src="https://skillicons.dev/icons?i=java,python,ts,js,react,nodejs,git,github,idea,vscode&theme=dark" alt="Java, Python, TypeScript, JavaScript, React, Node.js, Git, GitHub, IntelliJ IDEA e VS Code">
 
-### 💼 Sistemas para clientes
+## Sistemas para clientes
 
-Sistemas de PDV que desenvolvi para lojas e que estão em uso. O código é privado para proteger os dados dos clientes, e os repositórios abaixo descrevem cada projeto.
+O código desses PDVs é privado porque eles guardam dados dos clientes das lojas. Cada repositório abaixo explica o que o sistema faz e como foi construído.
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [pdv-assistencia-tecnica](https://github.com/Jaumbitin/pdv-assistencia-tecnica) | Ordens de serviço, frente de caixa e fotos dos aparelhos para assistência técnica de celulares | JavaScript · Cloudflare Workers · D1 · R2 |
-| [pdv-gestao-varejo](https://github.com/Jaumbitin/pdv-gestao-varejo) | Frente de caixa, estoque, finanças e backup para loja de varejo | React · TypeScript · Node.js · Express |
+| [pdv-assistencia-tecnica](https://github.com/Jaumbitin/pdv-assistencia-tecnica) | Ordens de serviço, frente de caixa e fotos dos aparelhos para uma assistência técnica de celulares | JavaScript · Cloudflare Workers · D1 · R2 |
+| [pdv-gestao-varejo](https://github.com/Jaumbitin/pdv-gestao-varejo) | Frente de caixa, estoque, finanças e backup para uma loja de varejo | React · TypeScript · Node.js · Express |
 
-### 🚀 Projetos em destaque
+## Outros projetos
 
 | Projeto | Descrição | Stack |
 |---|---|---|
