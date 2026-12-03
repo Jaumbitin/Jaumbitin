@@ -19,7 +19,7 @@ O código desses PDVs é privado porque eles guardam dados dos clientes das loja
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [pdv-assistencia-tecnica](https://github.com/Jaumbitin/pdv-assistencia-tecnica) | Ordens de serviço, frente de caixa e fotos dos aparelhos para uma assistência técnica de celulares | JavaScript · Cloudflare Workers · D1 · R2 |
-| [pdv-gestao-varejo](https://github.com/Jaumbitin/pdv-gestao-varejo) | Frente de caixa, estoque, finanças e backup para uma loja de varejo | React · TypeScript · Node.js · Express |
+| [pdv-gestao-varejo](https://github.com/Jaumbitin/pdv-gestao-varejo) | Frente de caixa, estoque, finanças e backup para uma loja de varejo | React · TypeScript · Node.js · Express · Cloudflare R2 |
 
 ## Outros projetos
 
